@@ -49,6 +49,7 @@ class ShadDatePicker extends StatefulWidget {
     this.formatMonthYear,
     this.formatMonth,
     this.formatYear,
+    this.dropdownFormatYear,
     this.formatWeekday,
     this.showWeekNumbers,
     this.weekStartsOn,
@@ -191,6 +192,7 @@ class ShadDatePicker extends StatefulWidget {
     this.formatMonthYear,
     this.formatMonth,
     this.formatYear,
+    this.dropdownFormatYear,
     this.formatWeekday,
     this.showWeekNumbers,
     this.weekStartsOn,
@@ -336,6 +338,7 @@ class ShadDatePicker extends StatefulWidget {
     this.formatMonthYear,
     this.formatMonth,
     this.formatYear,
+    this.dropdownFormatYear,
     this.formatWeekday,
     this.showWeekNumbers,
     this.weekStartsOn,
@@ -547,6 +550,9 @@ class ShadDatePicker extends StatefulWidget {
 
   /// {@macro ShadCalendar.formatYear}
   final String Function(DateTime date)? formatYear;
+
+  /// {@macro ShadCalendar.formatYear}
+  final String Function(DateTime date)? dropdownFormatYear;
 
   /// {@macro ShadCalendar.formatWeekday}
   final String Function(DateTime date)? formatWeekday;
@@ -1039,6 +1045,8 @@ class _ShadDatePickerState extends State<ShadDatePicker> {
               formatMonth:
                   widget.formatMonth ?? theme.datePickerTheme.formatMonth,
               formatYear: widget.formatYear ?? theme.datePickerTheme.formatYear,
+              dropdownFormatYear:
+                  widget.dropdownFormatYear ?? theme.datePickerTheme.formatYear,
               formatWeekday:
                   widget.formatWeekday ?? theme.datePickerTheme.formatWeekday,
               showWeekNumbers: widget.showWeekNumbers ??

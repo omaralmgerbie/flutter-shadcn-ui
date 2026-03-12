@@ -87,6 +87,9 @@ class ShadDatePickerFormField extends ShadFormBuilderField<DateTime> {
     /// {@macro ShadCalendar.formatYear}
     String Function(DateTime date)? formatYear,
 
+    /// {@macro ShadCalendar.dropdownFormatYear}
+    String Function(DateTime date)? dropdownFormatYear,
+
     /// {@macro ShadCalendar.formatWeekday}
     String Function(DateTime date)? formatWeekday,
 
@@ -447,6 +450,7 @@ class ShadDatePickerFormField extends ShadFormBuilderField<DateTime> {
               formatMonthYear: formatMonthYear,
               formatMonth: formatMonth,
               formatYear: formatYear,
+              dropdownFormatYear: dropdownFormatYear,
               formatWeekday: formatWeekday,
               showWeekNumbers: showWeekNumbers,
               weekStartsOn: weekStartsOn,
